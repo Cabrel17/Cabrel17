@@ -3,16 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=cabrel17&label=Profile%20views&color=0e75b6&style=flat" alt="cabrel17" /> </p>
 
-<!-- Activity Graph -->
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Cabrel17&color=70a5fd&bg_color=1a1b27&line=70a5fd&point=70a5fd&area_color=000000&hide_border=true&area=true" alt="Activity Graph" width="98%">
-
 <!-- Trophies -->
-
-
-
-
-
 
 <img src="https://github-profile-trophy-kannan.vercel.app//?username=Cabrel17&theme=tokyonight&no-frame=true&margin-w=10" alt="Trophies" />
 
@@ -39,3 +30,6 @@
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=cabrel17&" alt="cabrel17" /></p>
 
+<!-- Activity Graph -->
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Cabrel17&color=70a5fd&bg_color=1a1b27&line=70a5fd&point=70a5fd&area_color=000000&hide_border=true&area=true" alt="Activity Graph" width="98%">
