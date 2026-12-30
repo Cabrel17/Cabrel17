@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Cabrel GANGBE.</h1>
-<h3 align="center">Data Scientist & Statistician</h3>
+<h3 align="center">Data Scientist</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=cabrel17&label=Profile%20views&color=0e75b6&style=flat" alt="cabrel17" /> </p>
 
